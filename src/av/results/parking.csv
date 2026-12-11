@@ -1,0 +1,4 @@
+seed,valid,collision_free,reaches_goal,curvature_ok,length_m,max_curvature,reached,collision,max_cte,time
+2389253211656714279,1,1,1,1,41.9727,0.219142,1,0,0.335877,28
+8965042223006194219,0,,,,,,0,0,,
+7462725323705597150,1,1,1,1,33.2508,0.217436,1,0,0.34955,22.2
