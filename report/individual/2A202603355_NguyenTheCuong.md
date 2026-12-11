@@ -98,4 +98,4 @@ Biểu đồ sinh từ `results/delay_sweep.csv`. Dấu × đánh dấu lượt 
 
 ## Ghi nhận hỗ trợ
 
-Dùng ChatGPT/Codex để triển khai các TODO AV, MPC, safety filter và script vẽ biểu đồ, soạn dự đoán trước khi chạy và tổng hợp báo cáo từ số liệu mô phỏng. Các thí nghiệm và bộ kiểm được chạy trong PowerShell với MSSV 2A202603355.
+Dùng ChatGPT/Codex để triển khai các TODO AV, MPC, safety filter và script vẽ biểu đồ và tổng hợp báo cáo từ số liệu mô phỏng. Các thí nghiệm và bộ kiểm được chạy trong PowerShell với MSSV 2A202603355.
